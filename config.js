@@ -1,0 +1,1 @@
+window.CONFIG = { APP_NAME: "TodaHub", ZONE: "Mamburao", COMMISSION: 1 };

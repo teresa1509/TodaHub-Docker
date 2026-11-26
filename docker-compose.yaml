@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    image: todahub/todahub:latest
+    container_name: todahub-app
+    ports:
+      - "8080:80"
+    environment:
+      - APP_NAME=TodaHub
+      - ZONE=Mamburao
+      - COMMISSION=1
+    restart: unless-stopped
